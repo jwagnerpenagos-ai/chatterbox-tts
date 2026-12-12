@@ -1,7 +1,7 @@
 [project]
 name = "text-to-speech-chatterbox-tts"
 version = "0.1.0"
-description = "Add your description here"
+description = "Texto a voz en español con Chatterbox TTS"
 readme = "README.md"
 authors = [
     { name = "Gativiri", email = "jwagnerpenagos@gmail.com" }

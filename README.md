@@ -1,4 +1,4 @@
-# Text to Speech con Chatterbox TTS
+# 🗣️ Texto a voz con Chatterbox TTS
 
 Script de ejemplo que convierte texto en español a voz usando el modelo multilingüe de [Chatterbox TTS](https://github.com/resemble-ai/chatterbox). El resultado se guarda como `audio.wav`.
 
@@ -28,3 +28,11 @@ El texto y los parámetros de generación se editan directamente en `src/text_to
 | `repetition_penalty` | Penaliza repeticiones extrañas |
 | `min_p` | Filtra opciones improbables durante la generación |
 | `top_p` | Muestreo probabilístico (1.0 lo deja abierto) |
+
+## Resultado
+
+El audio generado con los parámetros del repo está en [`audio.wav`](audio.wav).
+
+## Tecnologías
+
+Python · Chatterbox TTS (Resemble AI) · PyTorch
